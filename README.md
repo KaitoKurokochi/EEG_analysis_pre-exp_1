@@ -6,29 +6,44 @@ My EEG analysis code with using fieldtrip -> [link](https://github.com/fieldtrip
 - make `startup.m` in `MATLAB` directory
 
 # the flow of processing 
-## pre-processing 
 0. read data
-1. filtering 
-2. ICA 
-3. remove noise components 
-4. save 
+2. filtering 
+3. ICA 
+4. identify noise components to remove
+5. make epochs 
+6. apply ICA 
+7. baseline correlation 
+8. show ERP on figure
 
-### read data 
-- check the header file 
+## read data 
+- **check the header file**
 
-### filtering
+## filtering
 - 1-30Hz, bandpass-filter 
 
-### ICA 
+## ICA 
 - `runica` (EEGLAB)
 - display time-strength data (like shown below)
 - display 2D topomap of the ratio of components (like shown below) 
 
 ![image](https://github.com/user-attachments/assets/d149225c-bbc9-4a69-8675-aedd4e29f4b1)
 
-### remove noise components 
-- manually choose components to remove 
+## remove noise components 
+- **manually choose components to remove**
 
-### save 
-- check the save file name
+## make epochs 
+- `s2`: fastball 
+- `s4`: slider 
 
+## baseline correlation 
+- -0.2 ~ 0.0s
+
+## divide data
+0. read data
+1. divide by stimulus
+
+### read data 
+- check the file name 
+
+### divide by stimulus 
+- fastball
