@@ -38,12 +38,4 @@ My EEG analysis code with using fieldtrip -> [link](https://github.com/fieldtrip
 ## baseline correlation 
 - -0.2 ~ 0.0s
 
-## divide data
-0. read data
-1. divide by stimulus
 
-### read data 
-- check the file name 
-
-### divide by stimulus 
-- fastball
